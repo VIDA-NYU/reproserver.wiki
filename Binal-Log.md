@@ -7,3 +7,9 @@ What you've done during the week
 ***
 
 # Week 1 
+
+Learned more about ReproZip by going through overview video and overall documentation.
+Picked up unpacking examples - digits-sklearn-OpenCV and bus-vis, applied them using the terminal as well as the GUI interface, to better understand GUI requirements.
+Started working with packing for digits-sklearn-OpenCV and bus-vis using demo VMs and got a hands-on on steps involved in packing and what could be added to the packing GUI.
+While testing the demo VM, reported one of the broken demo VM with the name "dev".
+Made a draft of the step by step processes that should be involved in the packing GUI. Broke them down into 3 basic steps - 1. Tracing 2.Editing Configuration files 3.Packing.
